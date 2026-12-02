@@ -1,5 +1,9 @@
 # SiliconTree — Interactive Computer Architecture & Hardware Security Simulation Suite
 
+## Live Deployment
+
+- **Deployed App:** [https://silicontree.vercel.app](https://silicontree.vercel.app)
+
 [![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
 [![Flask](https://img.shields.io/badge/Web_GUI-Flask_3.1-000000?style=flat&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
